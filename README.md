@@ -8,4 +8,4 @@ The website for Octagon Studios and its featured game, The Sky Is Fishing.
 ## Editing
 
 - **News:** copy the `<article>` in the `news` section and change the date, heading and text.
-- **Release date:** update it in the fact sheet (`studio` section) and in the last question of the `faq` section.
+- **Download link and status:** update them in the top banner, the `game` section, the latest news post, the fact sheet (`studio` section) and the last question of the `faq` section.

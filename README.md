@@ -12,4 +12,4 @@ Each page has its styles, drawings and script inside the one file.
 
 - **News:** in `index.html`, copy an `<article>` in the `news` section and change the date, heading and text.
 - **A new game:** in `index.html`, copy the `<article class="game">` block in the `games` section, and add a page for the game beside `the-sky-is-fishing.html`.
-- **Download links:** they are in both pages. Search for `itch.io`.
+- **Download links:** they are in both pages. Search for `releases/tag/latest`.
